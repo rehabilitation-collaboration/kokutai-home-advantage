@@ -1,5 +1,9 @@
 # Home Advantage in Japan's Kokutai: Evidence from 77 Editions and Sport-Type Heterogeneity
 
+> **Retracted and replaced (December 2026).** The first version of this paper (SSRN 7213698) compared hosts only with a random draw of prefectures, said wrongly that no rule favours hosts, and is retracted. The replacement, its data, code and numbers are in [`v2/`](v2/README.md); the corrected items are listed in [`CORRECTIONS.md`](CORRECTIONS.md). The first version as posted is kept under the tag `v1.0-as-posted`.
+>
+> Everything below this notice, and the files outside `v2/` other than `CORRECTIONS.md`, belong to the first version and are kept unchanged for the record, including their errors.
+
 A 75-edition host-rank truth test (1948-2025) with a 2024-2025 sport-level cross-sectional interaction test.
 
 ## Overview
