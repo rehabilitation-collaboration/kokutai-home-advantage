@@ -23,7 +23,7 @@ Each row the audit asked to fix, where it was fixed, and what was done.
 | sweep-I-kokutai-08 | Corrected in the text | The start of host victories was given as 1978 and called widely cited. The cited works give 1964. Methods say so. |
 | sweep-I-kokutai-09 | Corrected in the text | The Olympic study was said to have the same grouping and order of sports. It placed team games with subjective decisions. The Introduction no longer claims the same order, and Table 2 gives the result with team sports counted as judged. |
 | sweep-I-kokutai-10 | Corrected in the text | Home advantage at the Olympics was called unambiguous, and two studies were cited for more than they found. These statements are removed. |
-| sweep-H-kokutai-01 | Corrected in the text | The first version did not say that its main test was changed after another test was not significant. The notice and Methods say so. |
+| sweep-H-kokutai-01 | Corrected in the text | The first version did not say that its main test was changed after another test was not significant. The notice says that the main test was changed, and Table 3 says why. |
 | sweep-H-kokutai-02 | Corrected in the text | The use of AI was described more narrowly than it was. The declarations now say that Claude wrote the code, ran the analyses and drafted the text, and that comments came from ChatGPT. |
 | sweep-H-kokutai-03 | Corrected in the text | The text said that the author had checked all numbers and references. This was not so, and the declarations say so. |
 | dot-kokutai-05 | Fixed in the repository | The README had an old title and an old description. A notice at its top now says that it belongs to the first version. |

@@ -60,7 +60,7 @@ For each host we averaged the gain over judged sports and over other sports, and
 
 ### Changes from the first version
 
-The present analyses were fixed before they were run, but after the results of the first version and of an audit of it (see Declarations) were known. The audit had already given the rates by period and similar comparisons of sports, with a larger difference in the Emperor's Cup than in the Empress's Cup. Table 3 lists the changes.
+The present analyses were fixed before they were run, but after the results of the first version and of an audit of it (see Declarations) were known. The audit had already given the rates by period and similar comparisons of sports, with a larger difference in the Emperor's Cup than in the Empress's Cup. Table 3 lists the main changes; CORRECTIONS.md in the repository lists every corrected item.
 
 ## Results
 
@@ -86,7 +86,7 @@ The gain was larger in judged sports, as at the Olympics [6]. It is not evidence
 
 This study has five main limitations. First, only one prefecture won each year, so regular host victories lower the rate at which prefectures win in other years. This matters less for the top eight. Second, preparation, movement of athletes and exemption from qualifying were not measured.
 
-Third, the standings come from one secondary source. For the Empress's Cup, the source does not name six prefectures tied for seventh in 1958, possibly including the host, and it lists one prefecture twice in 1992. We counted prefectures not named as below eighth, and corrected the eighth place of 2008. The host's rank agreed with Japan Sport Association documents for 2003 to 2012, when every host was first, and with summed scores for the five editions above.
+Third, the standings come from one secondary source. For the Empress's Cup, the source does not name six prefectures tied for seventh in 1958, possibly including the host, and it lists one prefecture twice in 1992. We counted prefectures not named as below eighth, and corrected the eighth place of 2008 after the first calculation. The host's rank agreed with Japan Sport Association documents for 2003 to 2012, when every host was first, and with summed scores for the five editions above.
 
 Fourth, the comparison between sports rests on five hosts, and most of their comparison years lie within three years of hosting. Fifth, the way points were counted changed over the years [5], so early standings are not strictly comparable with later ones.
 
@@ -127,7 +127,7 @@ Fourth, the comparison between sports rests on five hosts, and most of their com
 
 [[Table 2: ../results/table2.md]]
 
-**Table 3.** Changes from the first version and from the plan of this version. Before and after refer to the results of this version.
+**Table 3.** Main changes from the first version and from the plan of this version. Before and after refer to the results of this version.
 
 [[Table 3: ../results/table3.md]]
 
