@@ -34,7 +34,7 @@ Hosts have won the Emperor's Cup so regularly since 1964 that the pattern has it
 
 At the Summer Olympics, home advantage was found in events that depend on subjective decisions, with little or none in athletics and weightlifting [6]. Whether the gain of Kokutai hosts also differs between sports is not established.
 
-The first version of this study compared hosts with a random draw of prefectures, which cannot show whether strong prefectures happened to host [7]. Here we ask how much higher a prefecture stands when it hosts than in other years, and whether hosts gain more in some types of sport. We also count host victories by period.
+The first version of this study compared hosts with a random draw of prefectures, which cannot show whether strong prefectures happened to host [7]. Here we ask how much higher a prefecture stands when it hosts than in other years, and whether hosts gain more in some types of sport.
 
 ## Methods
 
@@ -80,7 +80,7 @@ The host-year gain was {{sports.main.judged.mean|f1}} points per sport in judged
 
 ## Discussion
 
-In these editions, prefectures other than Tokyo won the Emperor's Cup only when they hosted, and then they usually did. Lasting differences in strength between prefectures cannot by themselves explain this.
+In these editions, prefectures other than Tokyo won the Emperor's Cup only when they hosted. Lasting differences in strength between prefectures cannot by themselves explain this.
 
 This agrees with the higher points of hosts reported for 2003 to 2011 [3]. Our results do not show what produces the gain. Hosts prepare athletes for years, and points were already higher in the three years before hosting [3]. Hosts may also skip regional qualifying. A study of five earlier hosts judged that this rule helped them, but that they would have won without it [5].
 
