@@ -5,8 +5,8 @@ Each row the audit asked to fix, where it was fixed, and what was done.
 | Row | Where | What was done |
 |---|---|---|
 | dot-kokutai-03 | Fixed in the analysis | Some prefecture names in the standings were not read, so the random draw had too few candidates in nine tables. All names that can be read are now read, and the simulation is removed. |
-| sweep-B-kokutai-01 | Fixed in the analysis | For 1951 to 1954 the source gives only separate standings by season. The first version used the summer and autumn standings as if they were overall. These editions are now left out, and Figure 1 shows them as open circles. |
-| sweep-B-kokutai-02 | Fixed in the analysis | The three winter sports, whose meets are held elsewhere, were counted as sports of the host without saying so. They are now left out. |
+| sweep-B-kokutai-01 | Fixed in the analysis | For 1951 to 1954 the source used gives only separate standings by season. The first version used the summer and autumn standings as if they were overall. These editions are now left out, and Figure 1 shows them as open circles. |
+| sweep-B-kokutai-02 | Fixed in the analysis | The three winter sports, whose hosts are chosen separately, were counted as sports of the host without saying so. They are now left out. |
 | sweep-F-kokutai-01 | Fixed in the analysis | Women's scores entered both cups, so the cells were not independent. The main comparison now uses the Emperor's Cup only, and the Empress's Cup is given separately. |
 | sweep-F-kokutai-02 | Fixed in the analysis | The special edition of 2023 was left out without saying so. It is now included, and the notice says that it had been left out. |
 | sweep-E-kokutai-02 | Fixed in the analysis | A simulation of the same chance rate was presented as support for the main test. It is replaced by a comparison with the same prefecture in other years. The limitations say that every host checked for 2003 to 2012 was first. |

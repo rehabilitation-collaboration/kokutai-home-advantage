@@ -24,13 +24,15 @@ prefectures can enter. The paper draws no conclusion from them. The host gain wa
 listed as open in `run.py`. Women's weightlifting admits only 15 to 45 prefectures, and equestrian, which admits 47, was not
 listed; moving its rows in
 `results/sport_extra.csv` raises the gain of judged sports in this group from 13.9 to 32.5 points. A regression in the audit for 2024
-and 2025, both cups, gave a host gain of -2.2 points (standard error 2.2) in sports open to all prefectures, while the larger gain in judged sports remained.
+and 2025, both cups, gave a host gain of -2.2 points (standard error 2.2) in sports that are open to all prefectures and not judged, and 18.9 points
+(6.8) more in judged sports. The two calculations differ in years, cups and comparison, so they are not estimates of the same quantity.
 
 ## Data
 
 - `data/ranks.csv`: top eight prefectures by edition and cup. Prefectures sharing a cell share the rank, and one misprinted
   name (大坂) is read as Osaka. The eighth place of the 2008 Empress's Cup is corrected from Chiba to Fukuoka after the association's PDF. `cell` is the text of the source. The eighth cell is empty in six tables, and the seventh of the
-  1958 Empress's Cup reads "Fukushima and six others".
+  1958 Empress's Cup reads "Fukushima and six others"; only Fukushima is
+  entered. The 1992 Empress's Cup lists Kyoto twice.
 - `data/hosts.csv`: host of each edition. `host` is the first prefecture listed by the Japan Sport Association.
 - `data/scores.csv`: score by prefecture, sport and cup. Cups are `tennou` (Emperor's) and `kougou` (Empress's).
 

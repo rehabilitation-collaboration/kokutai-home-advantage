@@ -1,4 +1,4 @@
-| Standing | Host year, n/N (%) | Same prefecture, other years, mean (%) | Difference, points (95% CI) | Equal chance (%) |
+| Standing | Host year, n/N (%) | Same prefecture, other years, mean (%) | Difference, percentage points (95% CI) | Equal chance (%) |
 | --- | --- | --- | --- | --- |
 | Emperor's Cup (men and women), First | 57/72 (79.2) | 2.2 | 77.0 (68.7 to 85.3) | 2.1 |
 | Emperor's Cup (men and women), Top 3 | 69/72 (95.8) | 6.8 | 89.0 (79.5 to 96.5) | 6.4 |

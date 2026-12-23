@@ -7,11 +7,11 @@ R = Path(__file__).resolve().parent / "results"; D = json.loads((R / "results.js
 CUP = {"emperor": "Emperor's Cup (men and women)", "empress": "Empress's Cup (women)"}; TOP = {"1": "First", "3": "Top 3", "8": "Top 8"}
 p = lambda v: "%.1f" % (100 * v)
 def table(name, head, rows): (R / name).write_text("\n".join("| " + " | ".join(r) + " |" for r in [head, ["---"] * len(head)] + rows) + "\n")
-table("table1.md", ["Standing", "Host year, n/N (%)", "Same prefecture, other years, mean (%)", "Difference, points (95% CI)", "Equal chance (%)"],
+table("table1.md", ["Standing", "Host year, n/N (%)", "Same prefecture, other years, mean (%)", "Difference, percentage points (95% CI)", "Equal chance (%)"],
       [["%s, %s" % (CUP[c], TOP[k]), "%d/%d (%s)" % (r["hosts_in_top_k"], r["n"], p(r["rate"])), p(r["own_rate"]), "%s (%s to %s)" % (p(r["diff"]), p(r["diff_ci"][0]), p(r["diff_ci"][1])), p(r["chance"])] for c in CUP for k, r in D["own"][c].items()])
 ci = lambda r, d=1: "%.*f (%.*f to %.*f)" % (d, r["mean"], d, r["ci"][0], d, r["ci"][1])
 line = lambda label, r, d=1: [label, ci(r["judged"], d), ci(r["other"], d), ci(r["difference"], d)]
-table("table2.md", ["Comparison", "Judged sports", "Other sports", "Difference"], [line("Main analysis", S["main"]), line("Team and racket sports counted as judged", S["team_with_judged"]), line("Scores in standard deviations", S["standardised"], 2), line("Empress's Cup", S["empress"])])
+table("table2.md", ["Comparison", "Judged sports", "Other sports", "Difference"], [line("Emperor's Cup, main analysis", S["main"]), line("Team and racket sports counted as judged", S["team_with_judged"]), line("Scores in standard deviations, not points", S["standardised"], 2), line("Empress's Cup", S["empress"])])
 plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.right": False})
 fig, axes = plt.subplots(2, 1, figsize=(7, 4.4), sharex=True, sharey=True)
 for ax, c in zip(axes, CUP):
