@@ -12,6 +12,12 @@ table("table1.md", ["Standing", "Host year, n/N (%)", "Same prefecture, other ye
 ci = lambda r, d=1: "%.*f (%.*f to %.*f)" % (d, r["mean"], d, r["ci"][0], d, r["ci"][1])
 line = lambda label, r, d=1: [label, ci(r["judged"], d), ci(r["other"], d), ci(r["difference"], d)]
 table("table2.md", ["Comparison", "Judged sports", "Other sports", "Difference"], [line("Emperor's Cup, main analysis", S["main"]), line("Team and racket sports counted as judged", S["team_with_judged"]), line("Scores in standard deviations, not points", S["standardised"], 2), line("Empress's Cup", S["empress"])])
+table("table3.md", ["Item", "First version or plan", "This version", "When and why"],
+      [["Main test", "Difference between types of sport in early drafts. It was not significant, and a comparison with chance replaced it without saying so", "Host years against other years of the same prefecture", "Before"],
+       ["Editions", "1951 to 1954 included, 2023 left out without saying so", "1951 to 1954 left out, 2023 included", "Before. The source gives only standings by season for 1951 to 1954"],
+       ["Scores by sport", "Two editions", "Five editions", "Before. More were found"],
+       ["Sports by the number of prefectures that can enter", "Planned", "Left out of the paper", "After. One sport had been misclassified, and the results changed with the classification (v2/README.md)"],
+       ["Hosts in the top three and top eight by period", "Planned", "Left out of the paper", "After. The values are in v2/results/results.json"]])
 plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.right": False})
 fig, axes = plt.subplots(2, 1, figsize=(7, 4.4), sharex=True, sharey=True)
 for ax, c in zip(axes, CUP):

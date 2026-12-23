@@ -18,7 +18,7 @@ End of Notice.
 
 Background: The host of Japan's National Sports Festival usually wins the overall title, the Emperor's Cup. How the same prefectures do in other years has not been described over its whole history, and little is known about differences between sports.
 
-Methods: We used the published top eight prefectures of {{n_editions|n}} editions from 1948 to 2025. For each edition, we compared the host's standing with that of the same prefecture in editions within 10 years that it did not host. For five editions with scores by sport, we compared the host-year gain between 11 sports classed as judged and the other sports.
+Methods: We used the published top eight prefectures of {{n_editions|n}} editions from 1948 to 2025. For each edition, we compared the host's standing with that of the same prefecture in editions within 10 years that it did not host. For five editions with scores by sport, we compared the host-year gain between sports classed as judged (11 in the Emperor's Cup) and the other sports.
 
 Results: Hosts won the Emperor's Cup in {{own.emperor.1.hosts_in_top_k|n}} of {{own.emperor.1.n|n}} editions ({{own.emperor.1.rate|pct1}}%), against a mean of {{own.emperor.1.own_rate|pct1}}% for the same prefectures in other years (difference {{own.emperor.1.diff|pct1}} percentage points, 95% CI {{own.emperor.1.diff_ci.0|pct1}} to {{own.emperor.1.diff_ci.1|pct1}}). They won {{periods.emperor.1964-2015.1.x|n}} of {{periods.emperor.1964-2015.n|n}} editions from 1964 to 2015 and {{periods.emperor.2016-2025.1.x|n}} of {{periods.emperor.2016-2025.n|n}} from 2016, and were first or second in all eight. The gain was larger in judged sports than in other sports, by {{sports.main.difference.mean|f1}} points per sport in the Emperor's Cup ({{sports.main.difference.ci.0|f1}} to {{sports.main.difference.ci.1|f1}}) and by {{sports.empress.difference.mean|f1}} in the women's Empress's Cup ({{sports.empress.difference.ci.0|f1}} to {{sports.empress.difference.ci.1|f1}}).
 
@@ -50,7 +50,7 @@ Scores by prefecture and sport were found for five editions: 2018 (Fukui), 2022 
 
 For each edition we recorded whether the host was first, in the top three and in the top eight. From this we subtracted the share of editions in which the same prefecture reached that standing without hosting, among editions within 10 years. Shares and differences were averaged over editions. The 95% confidence interval of the difference came from 10,000 bootstrap samples of host prefectures. Three sensitivity analyses used all other years, left out the three years on each side of the host year, and restored 1951 to 1954 (summer and autumn standings) without 2023, as in the first version.
 
-For three periods we also give the share of editions that the host won, with Wilson 95% confidence intervals. Earlier work dates the run of host victories from 1964 [2,5]. We chose 2016 as the start of the last period after seeing the results, so we did no test between periods.
+For three periods we also give the share of editions in which the host won the Emperor's Cup, with Wilson 95% confidence intervals, and the counts for the Empress's Cup. Earlier work dates the run of host victories from 1964 [2,5]. We chose 2016 as the start of the last period after seeing the results, so we did no test between periods.
 
 ### Comparison between sports
 
@@ -60,13 +60,13 @@ For each host we averaged the gain over judged sports and over other sports, and
 
 ### Changes from the first version
 
-Early drafts of the first version named the difference between types of sport as the main test. It was not significant, and the comparison of hosts with chance was then made the main test. The first version did not say this. The present analyses were fixed before they were run, but after the results of the first version and of an audit of it (see Declarations) were known. The audit had already given the rates by period and similar comparisons of sports, with a larger difference in the Emperor's Cup than in the Empress's Cup. The comparison of standings with the same prefecture in other years was new. One planned analysis, by the number of prefectures that can enter a sport, was left out after its results were seen, because they changed with the classification of single sports. It is described in the repository.
+The present analyses were fixed before they were run, but after the results of the first version and of an audit of it (see Declarations) were known. The audit had already given the rates by period and similar comparisons of sports, with a larger difference in the Emperor's Cup than in the Empress's Cup. Table 3 lists the changes.
 
 ## Results
 
 ### Host years and other years
 
-Hosts won the Emperor's Cup in {{own.emperor.1.hosts_in_top_k|n}} of {{own.emperor.1.n|n}} editions, and Tokyo won the other 15. No prefecture except Tokyo won it in a year it did not host. The mean share for the same prefecture in nearby editions was {{own.emperor.1.own_rate|pct1}}%, a difference of {{own.emperor.1.diff|pct1}} percentage points (95% CI {{own.emperor.1.diff_ci.0|pct1}} to {{own.emperor.1.diff_ci.1|pct1}}). Differences were also large for the Empress's Cup and for the top three and top eight (Table 1). In the sensitivity analyses the difference for winning the Emperor's Cup was between {{own_sensitivity.original_75_editions.emperor.1.diff|pct1}} and {{own_sensitivity.all_other_years.emperor.1.diff|pct1}} points.
+Hosts won the Emperor's Cup in {{own.emperor.1.hosts_in_top_k|n}} of {{own.emperor.1.n|n}} editions, and Tokyo won the other 15. No prefecture except Tokyo won it in a year it did not host. The mean share for the same prefecture in nearby editions was {{own.emperor.1.own_rate|pct1}}%, a difference of {{own.emperor.1.diff|pct1}} percentage points (95% CI {{own.emperor.1.diff_ci.0|pct1}} to {{own.emperor.1.diff_ci.1|pct1}}). Differences were also large for the Empress's Cup and for the top three and top eight (Table 1). In the sensitivity analyses the difference for winning the Emperor's Cup was between {{own_sensitivity.original_75_editions.emperor.1.diff|pct1}} and {{own_sensitivity.all_other_years.emperor.1.diff|pct1}} percentage points.
 
 ### Periods
 
@@ -86,9 +86,9 @@ The gain was larger in judged sports, as at the Olympics [6]. It is not evidence
 
 This study has five main limitations. First, only one prefecture won each year, so regular host victories lower the rate at which prefectures win in other years. This matters less for the top eight. Second, preparation, movement of athletes and exemption from qualifying were not measured.
 
-Third, the standings come from one secondary source. For the Empress's Cup, the source does not name six prefectures tied for seventh in 1958, possibly including the host, and it lists one prefecture twice in 1992. We counted prefectures not named as below eighth, and corrected one entry, the eighth place of 2008. The host's rank agreed with Japan Sport Association documents for 2003 to 2012, when every host was first, and with summed scores for the five editions above.
+Third, the standings come from one secondary source. For the Empress's Cup, the source does not name six prefectures tied for seventh in 1958, possibly including the host, and it lists one prefecture twice in 1992. We counted prefectures not named as below eighth, and corrected the eighth place of 2008. The host's rank agreed with Japan Sport Association documents for 2003 to 2012, when every host was first, and with summed scores for the five editions above.
 
-Fourth, the comparison between sports rests on five hosts. Most of their comparison years lie within three years of hosting. The study of 2003 to 2011 found that hosts already had more points in such years [3]. If this also holds for these five hosts, the gains are underestimated. Fifth, the way points were counted changed over the years [5], so early standings are not strictly comparable with later ones.
+Fourth, the comparison between sports rests on five hosts, and most of their comparison years lie within three years of hosting. Fifth, the way points were counted changed over the years [5], so early standings are not strictly comparable with later ones.
 
 ## Declarations
 
@@ -126,6 +126,10 @@ Fourth, the comparison between sports rests on five hosts. Most of their compari
 **Table 2.** Host-year gain in points per sport, mean of five hosts (95% confidence interval). The gain is relative to the other 46 prefectures and to the same prefecture in the other editions that held the sport.
 
 [[Table 2: ../results/table2.md]]
+
+**Table 3.** Changes from the first version and from the plan of this version. Before and after refer to the results of this version.
+
+[[Table 3: ../results/table3.md]]
 
 **Figure 1.** Rank of the host prefecture by year. Open circles are the four editions left out of the analysis, drawn from the summer and autumn standings. Dashed lines mark the starts of the periods in 1964 and 2016.
 
