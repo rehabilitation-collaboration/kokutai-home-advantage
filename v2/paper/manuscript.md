@@ -20,7 +20,7 @@ Background: The host of Japan's National Sports Festival usually wins the overal
 
 Methods: We used the published top eight prefectures of 72 editions from 1948 to 2025. For each edition, we compared the host's standing with that of the same prefecture in editions within 10 years that it did not host. For five editions with scores by sport, we compared the host-year gain between sports decided largely by judges or referees and other sports.
 
-Results: Hosts won the Emperor's Cup in 57 of 72 editions (79.2%), against a mean of 2.2% for the same prefectures in other years (difference 77.0 points, 95% CI 68.7 to 85.3). They won 51 of 52 editions from 1964 to 2015 and 3 of 8 from 2016, and were first or second in all eight. The gain was 21.4 points per sport larger in judged sports (14.5 to 28.2), and 5.9 points larger in the women's competition (-0.4 to 12.3).
+Results: Hosts won the Emperor's Cup in 57 of 72 editions (79.2%), against a mean of 2.2% for the same prefectures in other years (difference 77.0 points, 95% CI 68.7 to 85.3). They won 51 of 52 editions from 1964 to 2015 and 3 of 8 from 2016, and were first or second in all eight. The gain was larger in judged sports than in other sports, by 21.4 points per sport in the Emperor's Cup (14.5 to 28.2) and by 5.9 in the women's Empress's Cup (-0.4 to 12.3).
 
 Conclusions: Prefectures stood far higher in the year they hosted than in other years. The gain was larger in judged sports, less clearly so for women, but these data cannot separate judging from exemption from qualifying or from preparation by the host.
 
@@ -72,7 +72,7 @@ Hosts won the Emperor's Cup in 57 of 72 editions, and Tokyo won the other 15. No
 
 ### Periods
 
-Hosts won the Emperor's Cup in 3 of 12 editions up to 1963, in 51 of 52 from 1964 to 2015, and in 3 of 8 from 2016 (37.5%, 95% CI 13.7 to 69.4). For the Empress's Cup the counts were 2, 42 and 3. In all eight editions from 2016, the host was first or second in both cups (Figure 1).
+Hosts won the Emperor's Cup in 3 of 12 editions up to 1963, in 51 of 52 from 1964 to 2015, and in 3 of 8 from 2016 (37.5%, Wilson 95% CI 13.7 to 69.4). For the Empress's Cup the counts were 2, 42 and 3. In all eight editions from 2016, the host was first or second in both cups (Figure 1).
 
 ### Types of sport
 
@@ -84,9 +84,9 @@ In these editions, prefectures other than Tokyo won the Emperor's Cup only when 
 
 These results extend to 1948 to 2025 what was reported for 2003 to 2011 [3]. They do not show what produces the gain. Hosts prepare athletes for years, and points were already higher in the three years before hosting [3]. Hosts also skip regional qualifying. A study of five earlier hosts judged that this rule helped them, but that they would have won without it [5].
 
-The gain was larger in judged sports, as at the Olympics [6], but unlike there it was also large in other sports. It is not evidence of biased judging. Exemption from qualifying, training, venues and athletes who move to the host prefecture could also differ between sports. Separating these would need entry lists and the scores of individual judges.
+The gain was larger in judged sports, as at the Olympics [6]. It is not evidence of biased judging. Exemption from qualifying, training, venues and athletes who move to the host prefecture could also differ between sports. Separating these would need entry lists and the scores of individual judges.
 
-This study has five main limitations. First, only one prefecture can win each year, so regular host victories lower the rate at which prefectures win in other years. This matters less for the top eight. Second, preparation, movement of athletes and exemption from qualifying were not measured. Third, the standings come from one secondary source. We compared the host's rank with association documents for 2003 to 2012, when every host was first, and with summed scores for the five editions above. In the 1958 Empress's Cup six prefectures tied for seventh are not named. The host may be one of them but is counted as below eighth. Fourth, the comparison between sports rests on five hosts, and most of their comparison years lie within three years of hosting, when points are also raised [3]. Fifth, the way points were counted changed over the years [5], so early standings are not strictly comparable with later ones.
+This study has five main limitations. First, only one prefecture can win each year, so regular host victories lower the rate at which prefectures win in other years. This matters less for the top eight. Second, preparation, movement of athletes and exemption from qualifying were not measured. Third, the standings come from one secondary source. The host's rank agreed with association documents for 2003 to 2012, when every host was first, and with summed scores for the five editions above. In the 1958 Empress's Cup six prefectures tied for seventh are not named. The host may be one of them but is counted as below eighth. Fourth, the comparison between sports rests on five hosts, and most of their comparison years lie within three years of hosting, when points are also raised [3]. Fifth, the way points were counted changed over the years [5], so early standings are not strictly comparable with later ones.
 
 ## Declarations
 

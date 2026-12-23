@@ -21,8 +21,7 @@ for _, r in load_nagano_high_rank().iterrows():
     if r.cup == "tennou": hosts.append((ed, r.year, prefs[0], "|".join(prefs)))
     for i in range(1, 9):
         cell = unicodedata.normalize("NFKC", str(r["rank%d" % i] or "")).strip()
-        cell = JSPO.get((ed, r.cup, i), cell)
-        for part in re.split(r"[・･·,、\s]+", cell):
+        for part in re.split(r"[・･·,、\s]+", JSPO.get((ed, r.cup, i), cell)):
             p = TYPOS.get(part, part)
             if p in CODE: ranks.append((ed, r.year, r.cup, i, p, cell))
             else: unread.append((ed, r.year, r.cup, i, cell))
