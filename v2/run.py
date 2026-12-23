@@ -47,6 +47,7 @@ def extra(cup, standardise=False):
     """Host-year score minus the mean of the other 46, less the same quantity averaged over the same prefecture's other editions."""
     rows = []; s = scores[(scores.cup == cup) & ~scores.sport.isin(WINTER)]; rel = {}
     prefs = sorted(scores.pref.unique()); assert len(prefs) == 47
+    n = s.groupby("year").sport.nunique().to_dict(); assert n == ({y: 37 for y in HOST5} if cup == "tennou" else {**{y: 34 for y in HOST5}, 2024: 33}), n  # boxing was not held in 2024
     for (y, sp), g in s.groupby(["year", "sport"]):
         v = g.set_index("pref").score.reindex(prefs).fillna(0.0)
         if standardise: v = (v - v.mean()) / v.std(ddof=0)
@@ -65,8 +66,8 @@ def split(d, judged):
 m = extra("tennou"); out["sports"] = {"hosts": [HOST5[y] for y in sorted(HOST5)], "n_sports": int(m.sport.nunique()), "all_sports": tmean(m.groupby("year").extra.mean()), "main": split(m, ["subjective"]),
     "by_category": {c: tmean(g.groupby("year").extra.mean()) for c, g in m.groupby("category")},
     "team_with_judged": split(m, ["subjective", "semi_subjective"]), "standardised": split(extra("tennou", True), ["subjective"]), "empress": split(extra("kougou"), ["subjective"]),
-    "places": {("open" if o else "limited") + "_" + ("judged" if j else "other"): {**tmean(g.groupby("year").extra.mean()), "n_sports": int(g.sport.nunique())} for (o, j), g in m.groupby([m.open, m.category == "subjective"])},
-    "places_all": {("open" if o else "limited"): tmean(g.groupby("year").extra.mean()) for o, g in m.groupby("open")}}
+    "places_not_reported": {("open" if o else "limited") + "_" + ("judged" if j else "other"): {**tmean(g.groupby("year").extra.mean()), "n_sports": int(g.sport.nunique())} for (o, j), g in m.groupby([m.open, m.category == "subjective"])},
+    "places_all_not_reported": {("open" if o else "limited"): tmean(g.groupby("year").extra.mean()) for o, g in m.groupby("open")}}
 m.to_csv(D / "results/sport_extra.csv", index=False)
 def clean(x):
     if isinstance(x, dict): return {str(k): clean(v) for k, v in x.items()}
@@ -81,4 +82,4 @@ for c, t in out["periods"].items():
     for p, r in t.items(): print(c, p, r["n"], "own top1 %.3f" % r["own_rate_top1"], {k: "%d %.3f [%.3f, %.3f]" % (r[k]["x"], r[k]["rate"], *r[k]["ci"]) for k in KS})
 S = out["sports"]; print("sports", S["n_sports"], "all", f(S["all_sports"]))
 for n in ("main", "team_with_judged", "standardised", "empress"): print(n, {k: f(v) for k, v in S[n].items()}, "each", [round(x, 2) for x in S[n]["difference"]["each"]])
-print({k: f(v) for k, v in S["by_category"].items()}); print({k: (v["n_sports"], f(v)) for k, v in S["places"].items()}); print({k: f(v) for k, v in S["places_all"].items()})
+print({k: f(v) for k, v in S["by_category"].items()}); print({k: (v["n_sports"], f(v)) for k, v in S["places_not_reported"].items()}); print({k: f(v) for k, v in S["places_all_not_reported"].items()})

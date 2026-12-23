@@ -8,8 +8,8 @@ analysis of the version that replaces it. The files outside `v2/` belong to the 
 From the repository root, with Python 3.14 and the packages in `v2/requirements.txt`:
 
 ```
-python -I -B v2/run.py
-python -I -B v2/report.py
+python -I -B v2/run.py &&
+python -I -B v2/report.py &&
 python -I v2/paper/build.py
 ```
 
@@ -17,10 +17,18 @@ python -I v2/paper/build.py
 tables and figures. `paper/build.py` fills the numbers into `paper/template.md` and writes the manuscript and its PDF.
 `build_data.py` made the files in `data/`; it needs the saved pages for 2018, 2022 and 2023, which are not shared.
 
+## Results not used in the paper
+
+`places_not_reported` and `places_all_not_reported` in `results/results.json` divide the sports by whether nearly all
+prefectures can enter. The paper draws no conclusion from them. The host gain was 23.0 points in the eight sports
+listed as open in `run.py`. Women's weightlifting admits only 15 to 45 prefectures, and equestrian, which admits 47, was not
+listed; moving it raises the gain of judged sports in this group from 13.9 to 32.5 points. A regression in the audit for 2024
+and 2025, both cups, gave a host gain of -2.2 points (standard error 2.2) in sports open to all prefectures, while the larger gain in judged sports remained.
+
 ## Data
 
 - `data/ranks.csv`: top eight prefectures by edition and cup. Prefectures sharing a cell share the rank, and one misprinted
-  name (大坂) is read as Osaka. `cell` is the text of the source. The eighth cell is empty in six tables, and the seventh of the
+  name (大坂) is read as Osaka. The eighth place of the 2008 Empress's Cup is corrected from Chiba to Fukuoka after the association's PDF. `cell` is the text of the source. The eighth cell is empty in six tables, and the seventh of the
   1958 Empress's Cup reads "Fukushima and six others".
 - `data/hosts.csv`: host of each edition. `host` is the first prefecture listed by the Japan Sport Association.
 - `data/scores.csv`: score by prefecture, sport and cup. Cups are `tennou` (Emperor's) and `kougou` (Empress's).

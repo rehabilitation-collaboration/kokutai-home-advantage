@@ -88,8 +88,7 @@ def insert_files(html: str, base: Path) -> str:
 def main() -> None:
     data = json.loads(RESULTS.read_text())
     data["notice_date"] = "24 December 2026"
-    places = data["sports"]["places"]
-    data["sports"]["n_other"] = places["open_other"]["n_sports"] + places["limited_other"]["n_sports"]
+    data["sports"]["n_other"] = data["sports"]["n_sports"] - 11
     text = fill((HERE / "template.md").read_text(encoding="utf-8"), data)
     left = re.findall(r"\{\{.*?\}\}", text)
     if left:

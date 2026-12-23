@@ -14,7 +14,7 @@ Each row the audit asked to fix, where it was fixed, and what was done.
 | sweep-C-kokutai-03 | Fixed in the analysis | The run of host victories began in 1964, not 1978. The periods are now divided at 1964. |
 | sweep-A-kokutai-02 | Fixed in the analysis | The interaction was described as coming from the difference between two hosts, but it was their average. Each of the five hosts is now shown in Figure 2. |
 | sweep-D-kokutai-12 | Fixed in the analysis | The abstract said without limits that the concentration was lower after 2016. This held only for winning. The text now says that hosts won less often but were always first or second. |
-| dot-kokutai-04 | Corrected in the text | A tie in the 1958 Empress's Cup does not name all prefectures. The limitations say so. |
+| dot-kokutai-04 | Corrected in the text | A tie in the 1958 Empress's Cup does not name all prefectures. The limitations say so. The eighth place of the 2008 Empress's Cup is corrected from Chiba to Fukuoka. |
 | sweep-A-kokutai-03 | Corrected in the text | The host of a shared edition was said to be fixed by the official record. It was the first prefecture listed. Methods say so. |
 | sweep-B-kokutai-03 | Corrected in the text | Scores include points for taking part, which the text did not say. Methods say so. |
 | sweep-E-kokutai-04 | Corrected in the text | Three statements in the Discussion went beyond the results, among them that the gain is concentrated in judged sports. They are removed, and the gain in other sports is given. |
@@ -27,10 +27,10 @@ Each row the audit asked to fix, where it was fixed, and what was done.
 | sweep-H-kokutai-02 | Corrected in the text | The use of AI was described more narrowly than it was. The declarations now say that Claude wrote the code, ran the analyses and drafted the text, and that comments came from ChatGPT. |
 | sweep-H-kokutai-03 | Corrected in the text | The text said that the author had checked all numbers and references. This was not so, and the declarations say so. |
 | dot-kokutai-05 | Fixed in the repository | The README had an old title and an old description. A notice at its top now says that it belongs to the first version. |
-| dot-kokutai-06 | Fixed in the repository | Some results could not be produced with the steps in the README. v2/README.md gives the commands for all results of this version. |
+| dot-kokutai-06 | Fixed in the repository | Some results could not be produced with the steps in the README. v2/README.md gives the commands for the tables, figures and estimates of this version. |
 | sweep-G-kokutai-01 | Fixed in the repository | Some files and values were said to be in the repository but were not. v2 holds the inputs, code and results of this version, and v2/README.md lists the sources. |
-| dot-kokutai-01 | Claim removed | A bootstrap P value was printed as 0.155 where the output gives 0.156. The bootstrap is removed. |
-| dot-kokutai-02 | Claim removed | The way the bootstrap P value was computed was not described. The bootstrap is removed. |
+| dot-kokutai-01 | Claim removed | A bootstrap P value was printed as 0.155 where the output gives 0.156. The test is removed. |
+| dot-kokutai-02 | Claim removed | The way the bootstrap P value was computed was not described. The test is removed. |
 | sweep-D-kokutai-01 | Claim removed | The last digits of some numbers were computed from rounded values. They are removed, and every number is now rounded once, from the output. |
 | sweep-D-kokutai-02 | Claim removed | Two rows of a supplementary table held values computed for other years. The table is removed. |
 | sweep-D-kokutai-03 | Claim removed | An interval called Wilson had been computed by another method. It is removed, and the intervals now come from the code. |

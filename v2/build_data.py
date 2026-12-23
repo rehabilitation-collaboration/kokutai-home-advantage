@@ -12,6 +12,7 @@ from src.data_loader import load_nagano_high_rank, parse_jspo_xls_long_format
 from src.definitions import KOKUTAI_HOSTS, PREFECTURE_TO_CODE as CODE
 from src.sport_classifier import get_category
 TYPOS = {"大坂": "大阪"}
+JSPO = {(63, "kougou", 8): "福岡"}  # the source gives 千葉; the association PDF of the 63rd edition gives 福岡 (719 points; 千葉 is ninth)
 ranks, hosts, unread = [], [], []
 for _, r in load_nagano_high_rank().iterrows():
     ed = "special" if r.is_special else int(r.kai_num)
@@ -20,6 +21,7 @@ for _, r in load_nagano_high_rank().iterrows():
     if r.cup == "tennou": hosts.append((ed, r.year, prefs[0], "|".join(prefs)))
     for i in range(1, 9):
         cell = unicodedata.normalize("NFKC", str(r["rank%d" % i] or "")).strip()
+        cell = JSPO.get((ed, r.cup, i), cell)
         for part in re.split(r"[・･·,、\s]+", cell):
             p = TYPOS.get(part, part)
             if p in CODE: ranks.append((ed, r.year, r.cup, i, p, cell))
