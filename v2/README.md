@@ -20,8 +20,8 @@ tables and figures. `paper/build.py` fills the numbers into `paper/template.md` 
 ## Results not used in the paper
 
 `places_not_reported` and `places_all_not_reported` in `results/results.json` divide the sports by whether nearly all
-prefectures can enter. The paper draws no conclusion from them. The host gain was 23.0 points in the eight sports
-listed as open in `run.py`. Women's weightlifting admits only 15 to 45 prefectures, and equestrian, which admits 47, was not
+prefectures can enter. This analysis was planned and was left out after its results were seen. The host gain was 23.0 points in the eight sports
+listed as open in `run.py` and 37.4 points in the others. The planned shares of hosts in the top three and top eight by period are in `periods`. Women's weightlifting admits only 15 to 45 prefectures, and equestrian, which admits 47, was not
 listed; moving its rows in
 `results/sport_extra.csv` raises the gain of judged sports in this group from 13.9 to 32.5 points. A regression in the audit for 2024
 and 2025, both cups, gave a host gain of -2.2 points (standard error 2.2) in sports that are open to all prefectures and not judged, and 18.9 points
